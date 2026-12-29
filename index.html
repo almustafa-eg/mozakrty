@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مذاكرتي | منصتك التعليمية الملكية لجميع المراحل</title>
+  <meta name="description" content="منصة مذاكرتي التعليمية: مكتبة ملخصات منظمة، بنك أسئلة وامتحانات تفاعلية، جدول مذاكرة شخصي، ولوحة متابعة الإنجازات لجميع المراحل التعليمية." />
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-header-dark.png" alt="شعار منصة مذاكرتي" />
+        <div class="brand-text">
+          <strong>مذاكرتي</strong>
+          <span>النسخة الأساسية • MVP</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <a href="index.html" class="nav-link active">الرئيسية</a>
+        <a href="pages/library.html" class="nav-link">المكتبة التعليمية</a>
+        <a href="pages/exams.html" class="nav-link">الامتحانات</a>
+        <a href="pages/schedule.html" class="nav-link">جدول المذاكرة</a>
+        <a href="pages/dashboard.html" class="nav-link">إنجازاتي</a>
+        <a href="pages/assistant.html" class="nav-link">المساعد الذكي</a>
+        <a href="pages/community.html" class="nav-link">مجتمع الطلاب</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="pages/library.html" class="btn btn-primary btn-sm">ابدأ التعلم</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-tag">Royal Education • لجميع المراحل الدراسية</span>
+          <h1 class="hero-title">منصة <span class="accent">مذاكرتي</span>: طريقك المنظم نحو التفوق</h1>
+          <p class="hero-desc">
+            كل ما تحتاجه كمطوّر لمعرفتك في مكان واحد: ملخصات ومذكرات منظمة حسب المرحلة والدرس، بنك أسئلة تفاعلي بتصحيح تلقائي، وجدول مذاكرة يحفظ مهامك محلياً بواجهة ليلية مريحة للعين.
+          </p>
+          <div class="hero-cta">
+            <a href="pages/library.html" class="btn btn-primary">ابدأ التعلم الآن</a>
+            <a href="pages/exams.html" class="btn btn-outline">تصفح بنك الأسئلة</a>
+            <a href="pages/schedule.html" class="btn btn-gold">رتب جدولك</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <strong>5 مراحل</strong>
+              <span>من الابتدائي للجامعة</span>
+            </div>
+            <div class="stat-chip">
+              <strong>12+ ملخص</strong>
+              <span>محتوى تجريبي منظم</span>
+            </div>
+            <div class="stat-chip">
+              <strong>100% مجاني</strong>
+              <span>المرحلة الأولى MVP</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="hero-panel-top">
+            <h2>اختر مرحلتك الدراسية بسرعة</h2>
+            <span class="pill-live">جاهز للاستخدام</span>
+          </div>
+          <div class="quick-stage-list">
+            <a href="pages/library.html?stage=primary" class="quick-stage-item">
+              <div>
+                <strong>المرحلة الابتدائية</strong>
+                <small style="display:block;">الصف الرابع إلى السادس</small>
+              </div>
+              <span style="color:var(--gold);">←</span>
+            </a>
+            <a href="pages/library.html?stage=prep" class="quick-stage-item">
+              <div>
+                <strong>المرحلة الإعدادية</strong>
+                <small style="display:block;">الأول إلى الثالث الإعدادي</small>
+              </div>
+              <span style="color:var(--gold);">←</span>
+            </a>
+            <a href="pages/library.html?stage=secondary" class="quick-stage-item">
+              <div>
+                <strong>المرحلة الثانوية</strong>
+                <small style="display:block;">الأول إلى الثالث الثانوي</small>
+              </div>
+              <span style="color:var(--gold);">←</span>
+            </a>
+            <a href="pages/library.html?stage=baccalaureate" class="quick-stage-item">
+              <div>
+                <strong>البكالوريا</strong>
+                <small style="display:block;">المسارات العلمية والأدبية</small>
+              </div>
+              <span style="color:var(--gold);">←</span>
+            </a>
+            <a href="pages/library.html?stage=university" class="quick-stage-item">
+              <div>
+                <strong>المرحلة الجامعية</strong>
+                <small style="display:block;">الكليات العلمية والنظرية</small>
+              </div>
+              <span style="color:var(--gold);">←</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">المراحل التعليمية</span>
+            <h2 class="section-title">مسارات تعليمية منظمة لكل طالب</h2>
+          </div>
+          <a href="pages/library.html" class="btn btn-outline btn-sm">عرض المكتبة كاملة</a>
+        </div>
+        <div class="grid-3" id="stagesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">أحدث المحتوى</span>
+            <h2 class="section-title">أحدث الملخصات والمذكرات التجريبية</h2>
+            <p class="section-subtitle">يمكنك فتح أي ملخص، طباعته أو حفظه كـ PDF، أو حفظه في مفضلتك الشخصية.</p>
+          </div>
+          <a href="pages/library.html" class="btn btn-outline btn-sm">بحث وفلترة متقدمة</a>
+        </div>
+        <div class="grid-3" id="latestLibraryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">مميزات المنصة</span>
+            <h2 class="section-title">أدوات عملية مصممة لرحلتك الدراسية</h2>
+          </div>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-icon">📚</div>
+            <h3>مكتبة منظمة</h3>
+            <p>تقسيم واضح من المرحلة وحتى الدرس مع بحث سريع وحفظ للمفضلة وطباعة PDF.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📝</div>
+            <h3>امتحانات تفاعلية</h3>
+            <p>اختيار من متعدد، صح وخطأ، وأسئلة مقالية مع مؤقت زمني وتصحيح تلقائي فوري.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🗓️</div>
+            <h3>جدول مذاكرة ذكي</h3>
+            <p>نظم أيامك ومهامك ومواعيد امتحاناتك وتابع نسبة التزامك الأسبوعي مباشرة.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🏆</div>
+            <h3>إنجازات حقيقية</h3>
+            <p>إحصائيات وشارات إنجاز محسوبة فعلياً من نشاطك داخل المتصفح دون أرقام وهمية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">الأسئلة الشائعة</span>
+            <h2 class="section-title">إجابات سريعة قبل أن تبدأ</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>هل منصة «مذاكرتي» مجانية حالياً؟</summary>
+            <p>نعم، النسخة الأساسية (المرحلة الأولى MVP) مجانية بالكامل وتعمل مباشرة في المتصفح دون أي رسوم.</p>
+          </details>
+          <details class="faq-item">
+            <summary>أين تُحفظ مهام الجدول ونتائج الامتحانات؟</summary>
+            <p>في هذه المرحلة الأولى تُحفظ محلياً داخل متصفحك (localStorage) فقط لحماية خصوصيتك. في المرحلة الثانية سيتم ربط قاعدة بيانات (Supabase) لمزامنة البيانات بين أجهزتك.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل المساعد الذكي يعمل بالذكاء الاصطناعي الآن؟</summary>
+            <p>لا؛ وفق مبدأ الشفافية الكاملة تم تجهيز صفحة المساعد الذكي لتوضيح الوظائف المخطط لها، والخدمة الفعلية ستُربط في المرحلة الثالثة.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+            <img src="assets/logo-header-dark.png" alt="مذاكرتي" />
+            <div class="brand-text">
+              <strong>مذاكرتي</strong>
+              <span>هوية Royal Education الليلية</span>
+            </div>
+          </a>
+          <p style="color:var(--text-muted); font-size:0.9rem;">منصة تعليمية عربية قابلة للتطوير والتوسع لخدمة الطلاب من المرحلة الابتدائية وحتى الجامعة.</p>
+        </div>
+        <div class="footer-col">
+          <h4>أقسام المنصة</h4>
+          <ul>
+            <li><a href="pages/library.html">المكتبة التعليمية</a></li>
+            <li><a href="pages/exams.html">بنك الأسئلة والامتحانات</a></li>
+            <li><a href="pages/schedule.html">جدول مذاكرتي</a></li>
+            <li><a href="pages/dashboard.html">لوحة إنجازاتي</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>التطوير المستقبلي</h4>
+          <ul>
+            <li><a href="pages/assistant.html">مساعد مذاكرتي الذكي (قيد التطوير)</a></li>
+            <li><a href="pages/community.html">مجتمع الطلاب (المرحلة الثانية)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>حول الإصدار</h4>
+          <ul>
+            <li style="color:var(--text-muted); font-size:0.9rem;">الإصدار: المرحلة الأولى MVP</li>
+            <li style="color:var(--text-muted); font-size:0.9rem;">التقنيات: HTML5 / CSS3 / Vanilla JS</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> منصة مذاكرتي التعليمية. جميع الحقوق محفوظة.</span>
+        <span>مصمم بعناية لدعم العربية (RTL) والتصفح المريح ليلاً.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

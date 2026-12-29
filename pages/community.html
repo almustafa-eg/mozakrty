@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجتمع الطلاب | مذاكرتي</title>
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logo-header-dark.png" alt="شعار منصة مذاكرتي" />
+        <div class="brand-text">
+          <strong>مذاكرتي</strong>
+          <span>مجتمع الطلاب</span>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html" class="nav-link">الرئيسية</a>
+        <a href="library.html" class="nav-link">المكتبة التعليمية</a>
+        <a href="exams.html" class="nav-link">الامتحانات</a>
+        <a href="schedule.html" class="nav-link">جدول المذاكرة</a>
+        <a href="dashboard.html" class="nav-link">إنجازاتي</a>
+        <a href="assistant.html" class="nav-link">المساعد الذكي</a>
+        <a href="community.html" class="nav-link active">مجتمع الطلاب</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag">المرحلة الثانية • جاهز للربط بقاعدة البيانات</span>
+      <h1>مجتمع الطلاب</h1>
+      <p>مساحة لتبادل الأسئلة والملخصات ومجموعات الدراسة تحت إشراف إداري ونظام إبلاغ لحماية الطلاب.</p>
+    </div>
+  </section>
+
+  <main class="container" style="padding-bottom:3rem;">
+    <div class="notice notice-burgundy">
+      <strong>ملاحظة تقنية:</strong> نشر المشاركات المشتركة بين الطلاب، الردود، المجموعات الدراسية، ونظام الإبلاغ والإشراف تتطلب ربط قاعدة بيانات حقيقية (مثل <strong>Supabase</strong>) وحسابات مستخدمين في المرحلة الثانية. يمكنك الآن حفظ مسودات أسئلتك وملاحظاتك محلياً على جهازك فقط.
+    </div>
+
+    <div class="schedule-layout">
+      <aside class="card">
+        <h2 style="font-size:1.2rem; margin-bottom:1rem;">أضف مسودة سؤال أو ملخص (محلية)</h2>
+        <form id="communityDraftForm" style="display:grid; gap:0.85rem;">
+          <div class="field">
+            <label for="postTitle">عنوان السؤال أو الموضوع</label>
+            <input type="text" id="postTitle" class="input" placeholder="مثال: سؤال في قانون نيوتن الثاني" required />
+          </div>
+          <div class="field">
+            <label for="postSubject">المادة</label>
+            <input type="text" id="postSubject" class="input" placeholder="مثال: الفيزياء" />
+          </div>
+          <div class="field">
+            <label for="postBody">التفاصيل</label>
+            <textarea id="postBody" class="textarea" placeholder="اكتب سؤالك أو ملاحظتك هنا..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">حفظ المسودة محلياً</button>
+        </form>
+      </aside>
+
+      <section>
+        <h2 style="font-size:1.25rem; margin-bottom:1rem;">مسوداتك المحلية</h2>
+        <div id="communityDraftList"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© <span id="currentYear"></span> منصة مذاكرتي التعليمية.</span>
+      <a href="../index.html" style="color:var(--gold);">العودة إلى الرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المكتبة التعليمية | مذاكرتي</title>
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logo-header-dark.png" alt="شعار منصة مذاكرتي" />
+        <div class="brand-text">
+          <strong>مذاكرتي</strong>
+          <span>المكتبة التعليمية</span>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html" class="nav-link">الرئيسية</a>
+        <a href="library.html" class="nav-link active">المكتبة التعليمية</a>
+        <a href="exams.html" class="nav-link">الامتحانات</a>
+        <a href="schedule.html" class="nav-link">جدول المذاكرة</a>
+        <a href="dashboard.html" class="nav-link">إنجازاتي</a>
+        <a href="assistant.html" class="nav-link">المساعد الذكي</a>
+        <a href="community.html" class="nav-link">مجتمع الطلاب</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag">المرحلة ← الصف ← المادة ← الوحدة ← الدرس</span>
+      <h1>المكتبة التعليمية</h1>
+      <p>ابحث وصفِّ الملخصات والمذكرات وملفات PDF التجريبية حسب مرحلتك الدراسية ومادتك ونوع المحتوى.</p>
+    </div>
+  </section>
+
+  <main class="container" style="padding-bottom:3rem;">
+    <div class="filter-bar">
+      <div class="field">
+        <label for="libSearch">بحث سريع</label>
+        <input type="search" id="libSearch" class="input" placeholder="ابحث باسم الدرس، المادة، أو الوحدة..." />
+      </div>
+      <div class="field">
+        <label for="libStage">المرحلة التعليمية</label>
+        <select id="libStage" class="select">
+          <option value="all">جميع المراحل</option>
+          <option value="primary">المرحلة الابتدائية</option>
+          <option value="prep">المرحلة الإعدادية</option>
+          <option value="secondary">المرحلة الثانوية</option>
+          <option value="baccalaureate">البكالوريا</option>
+          <option value="university">المرحلة الجامعية</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="libSubject">المادة الدراسية</label>
+        <select id="libSubject" class="select">
+          <option value="all">جميع المواد</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="libType">نوع المحتوى</label>
+        <select id="libType" class="select">
+          <option value="all">كل الأنواع</option>
+        </select>
+      </div>
+    </div>
+
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.1rem; flex-wrap:wrap; gap:0.5rem;">
+      <span id="libCount" style="color:var(--text-muted); font-size:0.92rem;"></span>
+      <span class="badge badge-muted">محتوى تجريبي منظم بدون نسب لأي مدرس</span>
+    </div>
+
+    <div class="grid-3" id="libraryGrid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="lessonModal" hidden>
+    <div class="modal-dialog" id="lessonModalBody"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© <span id="currentYear"></span> منصة مذاكرتي التعليمية.</span>
+      <a href="../index.html" style="color:var(--gold);">العودة إلى الرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

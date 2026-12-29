@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك الأسئلة والامتحانات | مذاكرتي</title>
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logo-header-dark.png" alt="شعار منصة مذاكرتي" />
+        <div class="brand-text">
+          <strong>مذاكرتي</strong>
+          <span>بنك الأسئلة والامتحانات</span>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html" class="nav-link">الرئيسية</a>
+        <a href="library.html" class="nav-link">المكتبة التعليمية</a>
+        <a href="exams.html" class="nav-link active">الامتحانات</a>
+        <a href="schedule.html" class="nav-link">جدول المذاكرة</a>
+        <a href="dashboard.html" class="nav-link">إنجازاتي</a>
+        <a href="assistant.html" class="nav-link">المساعد الذكي</a>
+        <a href="community.html" class="nav-link">مجتمع الطلاب</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag">تصحيح تلقائي للأسئلة الموضوعية</span>
+      <h1>بنك الأسئلة والامتحانات</h1>
+      <p>اختر مرحلتك الدراسية والمؤقت الزمني الاختياري، وحل أسئلة اختيار من متعدد وصح وخطأ وأسئلة مقالية مع مراجعة فورية للأخطاء.</p>
+    </div>
+  </section>
+
+  <main class="container" style="padding-bottom:3rem;">
+    <div class="exam-setup">
+      <div class="grid-3" style="align-items:end;">
+        <div class="field">
+          <label for="examStage">اختر المرحلة الدراسية</label>
+          <select id="examStage" class="select">
+            <option value="all">امتحان شامل (جميع المراحل)</option>
+            <option value="primary">المرحلة الابتدائية</option>
+            <option value="prep">المرحلة الإعدادية</option>
+            <option value="secondary">المرحلة الثانوية</option>
+            <option value="baccalaureate">البكالوريا</option>
+            <option value="university">المرحلة الجامعية</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="examTimer">المؤقت الزمني (اختياري)</label>
+          <select id="examTimer" class="select">
+            <option value="0">بدون مؤقت</option>
+            <option value="5">5 دقائق</option>
+            <option value="10">10 دقائق</option>
+            <option value="15">15 دقيقة</option>
+          </select>
+        </div>
+        <div>
+          <button type="button" id="startExamBtn" class="btn btn-primary" style="width:100%;">ابدأ الامتحان الآن</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="examArea"></div>
+
+    <section class="section" style="padding-bottom:0;">
+      <h2 class="section-title" style="font-size:1.65rem; margin-bottom:1rem;">سجل محاولاتك المحفوظ محلياً</h2>
+      <div id="attemptsHistory"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© <span id="currentYear"></span> منصة مذاكرتي التعليمية.</span>
+      <a href="../index.html" style="color:var(--gold);">العودة إلى الرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

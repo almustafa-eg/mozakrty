@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إنجازاتي | مذاكرتي</title>
+  <link rel="icon" type="image/png" href="../assets/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logo-header-dark.png" alt="شعار منصة مذاكرتي" />
+        <div class="brand-text">
+          <strong>مذاكرتي</strong>
+          <span>لوحة الطالب وإنجازاتي</span>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html" class="nav-link">الرئيسية</a>
+        <a href="library.html" class="nav-link">المكتبة التعليمية</a>
+        <a href="exams.html" class="nav-link">الامتحانات</a>
+        <a href="schedule.html" class="nav-link">جدول المذاكرة</a>
+        <a href="dashboard.html" class="nav-link active">إنجازاتي</a>
+        <a href="assistant.html" class="nav-link">المساعد الذكي</a>
+        <a href="community.html" class="nav-link">مجتمع الطلاب</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag">إحصائيات حقيقية من استخدامك</span>
+      <h1 id="studentWelcome">لوحة إنجازات الطالب</h1>
+      <p>كل الأرقام والشارات هنا محسوبة تلقائياً من مهامك وامتحاناتك المحفوظة محلياً داخل هذا المتصفح — دون أي بيانات وهمية.</p>
+    </div>
+  </section>
+
+  <main class="container" id="dashboardRoot" style="padding-bottom:3rem;">
+    <div class="grid-4" style="margin-bottom:2rem;">
+      <div class="card">
+        <span style="color:var(--text-muted); font-size:0.86rem;">المهام المكتملة</span>
+        <div id="statDoneTasks" style="font-size:1.85rem; font-weight:800; color:var(--gold); margin-top:0.25rem;">0 / 0</div>
+      </div>
+      <div class="card">
+        <span style="color:var(--text-muted); font-size:0.86rem;">الامتحانات التي أديتها</span>
+        <div id="statExamsCount" style="font-size:1.85rem; font-weight:800; color:var(--gold); margin-top:0.25rem;">0</div>
+      </div>
+      <div class="card">
+        <span style="color:var(--text-muted); font-size:0.86rem;">متوسط نتائجك</span>
+        <div id="statAvgScore" style="font-size:1.85rem; font-weight:800; color:var(--gold); margin-top:0.25rem;">—</div>
+      </div>
+      <div class="card">
+        <span style="color:var(--text-muted); font-size:0.86rem;">الدروس المحفوظة بالمفضلة</span>
+        <div id="statFavsCount" style="font-size:1.85rem; font-weight:800; color:var(--gold); margin-top:0.25rem;">0</div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="align-items:start; margin-bottom:2rem;">
+      <section class="card">
+        <h2 style="font-size:1.25rem; margin-bottom:1rem;">بيانات الطالب (محلية مؤقتاً)</h2>
+        <form id="profileForm" style="display:grid; gap:0.85rem;">
+          <div class="field">
+            <label for="studentName">الاسم</label>
+            <input type="text" id="studentName" class="input" placeholder="اكتب اسمك ليظهر في اللوحة" />
+          </div>
+          <div class="field">
+            <label for="studentStage">المرحلة الدراسية</label>
+            <select id="studentStage" class="select">
+              <option value="primary">المرحلة الابتدائية</option>
+              <option value="prep">المرحلة الإعدادية</option>
+              <option value="secondary">المرحلة الثانوية</option>
+              <option value="baccalaureate">البكالوريا</option>
+              <option value="university">المرحلة الجامعية</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm" style="justify-self:start;">حفظ البيانات محلياً</button>
+        </form>
+        <p style="color:var(--text-dim); font-size:0.82rem; margin-top:0.9rem;">
+          نظام الحسابات وتسجيل الدخول والمزامنة بين الأجهزة سيتم ربطه بـ Supabase في المرحلة الثانية.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2 style="font-size:1.25rem; margin-bottom:1rem;">الدروس المحفوظة في المفضلة</h2>
+        <div id="favLessonsWrap"></div>
+      </section>
+    </div>
+
+    <section>
+      <h2 class="section-title" style="font-size:1.65rem; margin-bottom:1rem;">شارات الإنجاز</h2>
+      <div class="grid-4" id="badgesGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© <span id="currentYear"></span> منصة مذاكرتي التعليمية.</span>
+      <a href="../index.html" style="color:var(--gold);">العودة إلى الرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
